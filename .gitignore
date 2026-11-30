@@ -481,11 +481,5 @@ $RECYCLE.BIN/
 # Vim temporary swap files
 *.swp
 
-# =================
 
-# Ignora o arquivo de variaveis de ambiente
-.env
-
-# Ignore as variaçõe dos arquivos de ambiente
-.env*
 

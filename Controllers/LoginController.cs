@@ -83,7 +83,7 @@ public class LoginController : Controller
 
         bool aluno = await _context.Aluno.AnyAsync(a => a.IdAluno == usuario.IdUsuario);
 
-        string? tipoUsuario = administrador ? "Adiministrador" : aluno ? "Aluno" : null;
+        string? tipoUsuario = administrador ? "Administrador" : aluno ? "Aluno" : null;
 
         // cria uma lista de clais com as informação do usuario autencicado
         var claims = new List<Claim>

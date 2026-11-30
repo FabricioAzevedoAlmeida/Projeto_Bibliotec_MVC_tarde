@@ -24,7 +24,7 @@ public class LivroController : Controller
             .Include(l => l.IdAutorNavigation)
             .Include(l => l.IdStatusNavigation)
             .Include(l => l.IdCategoria)
-            .Include(l => l.Titulo)
+            .OrderBy(l => l.Titulo)
             .ToListAsync();
 
         if (User.IsInRole("Administrador"))
